@@ -1,0 +1,18 @@
+.footer-inner{
+  width: 100%;
+  height: 100%;
+}
+.footer-inner div{
+  width: 50%;
+  background-color: rgb(3, 69, 3);
+  color: antiquewhite;
+  font-size: small;
+  padding: 10px;
+  padding-bottom: 30px;
+}
+.follow-logo img{
+  margin-right: 10px;
+  height: 50px;
+  width: 200px;
+
+}

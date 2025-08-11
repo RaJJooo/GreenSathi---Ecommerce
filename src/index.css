@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Kalnia+Glaze:wght@100..700&family=Miniver&family=Mozilla+Headline:wght@200..700&display=swap');
+
+*{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.miniver-regular {
+  font-family: "Miniver", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+a.active hr{
+  display: block;
+}

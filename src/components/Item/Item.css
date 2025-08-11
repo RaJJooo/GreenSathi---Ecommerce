@@ -1,0 +1,36 @@
+.item{
+  height: 100%;
+  width: 100%;
+  padding: 10px;
+}
+
+.item img{
+  height: 100%;
+  width: 100%;
+  border-radius: 20px;
+}
+.item h3{
+  /* width: 100%; */
+  font-size: small;
+}
+.item h2{
+  width: 100%;
+  background-color: green;
+  color: wheat;
+  text-align: center;
+  padding: 3%;
+  margin-top: 2%;
+  cursor: pointer;
+}
+.item h2:hover{
+  background-color: rgb(1, 57, 1);
+  color: wheat;
+}
+.item p{
+font-size: medium;
+}
+/* @media (min-width: 640px) {
+  .item p {
+    font-size: 20px;
+  }
+} */

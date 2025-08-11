@@ -1,0 +1,31 @@
+.outer{
+  width: 100%;
+  background-color: #addbaf;
+  border-radius: 10%;
+  color: black;
+  margin: 1%;
+  margin-top: 0;
+  border: 3px solid rgb(72, 148, 91);
+  margin-bottom: 3%;
+}
+.outer .options{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  border-radius: 10%;
+  cursor: pointer;
+  padding: 0.1%;
+  padding: 0.2%;
+}
+.outer .options:hover{
+  background-color: #0f2b11;
+  color: #93DA97;
+}
+.options-op{
+  width: 40%;
+  
+}
+.heading{
+  font-weight: bold;
+}
